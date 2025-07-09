@@ -40,3 +40,8 @@ Hugging Face
 3. [Addy Osmani](https://addyosmani.com/)
 4. [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified/videos)
 5. [Great Front End - Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design)
+
+## Office Tool
+
+1. [PDF.ai](https://pdf.ai)
+Chat with your doc with AI.
