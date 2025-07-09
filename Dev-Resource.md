@@ -41,6 +41,11 @@ Hugging Face
 4. [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified/videos)
 5. [Great Front End - Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design)
 
+## JS Library
+
+1. RoughNotation.js
+https://www.youtube.com/watch?v=EN-WGLPD1-c
+
 ## Office Tool
 
 1. [PDF.ai](https://pdf.ai)
