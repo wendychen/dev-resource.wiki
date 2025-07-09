@@ -34,6 +34,11 @@ Hugging Face
 1. [softr](https://www.softr.io/)
 Softr launches databases.
 
+## Learn Tech
+
+1. Chrome Extension AI assistant in solving LeetCode problem
+https://www.linkedin.com/posts/itsaryanchauhan_dsa-leetcode-aiinlearning-activity-7348652144008318976-gRPi
+
 ## Front End
 
 1. [This Week in React](https://thisweekinreact.com/)
