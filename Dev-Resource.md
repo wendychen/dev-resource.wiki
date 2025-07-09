@@ -9,8 +9,8 @@
 
 ## Front End
 
-[This Week in React](https://thisweekinreact.com/)
-[FrontendMasters](frontendmasters.com)
-[Addy Osmani](https://addyosmani.com/)
-[Web Dev Simplified](https://www.youtube.com/@WebDevSimplified/videos)
-[Great Front End - Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design)
+1. [This Week in React](https://thisweekinreact.com/)
+2. [FrontendMasters](frontendmasters.com)
+3. [Addy Osmani](https://addyosmani.com/)
+4. [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified/videos)
+5. [Great Front End - Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design)
