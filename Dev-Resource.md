@@ -15,8 +15,8 @@ Hugging Face
 
 ## Mockuuups
 
-[previewed](https://previewed.app/)
-[Mockuuups](https://mockuuups.studio/)
+1. [previewed](https://previewed.app/)
+2. [Mockuuups](https://mockuuups.studio/)
 
 ## Front End
 
