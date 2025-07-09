@@ -13,6 +13,11 @@ Hugging Face
 4. [use-mcp](https://github.com/modelcontextprotocol/use-mcp)
    A lightweight React hook for connecting to Model Context Protocol (MCP) servers.
 
+## Mockuuups
+
+[previewed](https://previewed.app/)
+[Mockuuups](https://mockuuups.studio/)
+
 ## Front End
 
 1. [This Week in React](https://thisweekinreact.com/)
