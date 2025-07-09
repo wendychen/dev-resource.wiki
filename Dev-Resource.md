@@ -44,4 +44,4 @@ Hugging Face
 ## Office Tool
 
 1. [PDF.ai](https://pdf.ai)
-Chat with your doc with AI.
+Chat with your doc with AI. PDF Max size: 50mb
