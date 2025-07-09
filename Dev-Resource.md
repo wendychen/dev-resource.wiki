@@ -1,3 +1,9 @@
+## AI
+
+Hugging Face
+
+1. [DeepSite v2](https://huggingface.co/spaces/enzostvs/deepsite)
+
 ## MCP
 
 1. [Smithery - Model Context Protocol Registry](https://smithery.ai/)
