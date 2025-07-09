@@ -46,6 +46,12 @@ Hugging Face
 1. RoughNotation.js
 https://www.youtube.com/watch?v=EN-WGLPD1-c
 
+## Video Production
+
+1. [Guidde](guidde.com)
+Guidde is an AI-powered tool designed to help you instantly create step-by-step visual tutorials based on your screen activity
+
+
 ## Office Tool
 
 1. [PDF.ai](https://pdf.ai)
