@@ -18,6 +18,12 @@ Hugging Face
 1. [previewed](https://previewed.app/)
 2. [Mockuuups](https://mockuuups.studio/)
 
+## Icon Packs
+
+[Font Awesome](https://fontawesome.com/)
+[FLATICON](https://www.flaticon.com/)
+[ICONS8](https://icons8.com/)
+
 ## Front End
 
 1. [This Week in React](https://thisweekinreact.com/)
