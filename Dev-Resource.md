@@ -20,9 +20,9 @@ Hugging Face
 
 ## Icon Packs
 
-[Font Awesome](https://fontawesome.com/)
-[FLATICON](https://www.flaticon.com/)
-[ICONS8](https://icons8.com/)
+1. [Font Awesome](https://fontawesome.com/)
+2. [FLATICON](https://www.flaticon.com/)
+3. [ICONS8](https://icons8.com/)
 
 ## Front End
 
