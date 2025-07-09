@@ -46,6 +46,12 @@ Hugging Face
 1. RoughNotation.js
 https://www.youtube.com/watch?v=EN-WGLPD1-c
 
+## Meeting
+
+1. [Grain]([The AI Notetaker Built for Growing Teams](https://grain.com/))
+2. [Fathom AI Notetaker](https://fathom.video/)
+Real-time AI meeting assistant.
+
 ## Video Production
 
 1. [Guidde](guidde.com)
