@@ -7,10 +7,10 @@ Hugging Face
 ## MCP
 
 1. [Smithery - Model Context Protocol Registry](https://smithery.ai/)
-2. [Model Context Protocol servers](https://github.com/modelcontextprotocol/servers)
+2. [Model Context Protocol servers](https://github.com/modelcontextprotocol/servers) - 
    Awesome MCP Servers
 3. [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)
-4. [use-mcp](https://github.com/modelcontextprotocol/use-mcp)
+4. [use-mcp](https://github.com/modelcontextprotocol/use-mcp) - 
    A lightweight React hook for connecting to Model Context Protocol (MCP) servers.
 
 ## Mock Up
@@ -48,15 +48,15 @@ https://www.youtube.com/watch?v=EN-WGLPD1-c
 
 ## Meeting
 
-1. [Grain](https://grain.com/)
+1. [Grain](https://grain.com/) - 
 The AI Notetaker Built for Growing Teams.
 
-2. [Fathom AI Notetaker](https://fathom.video/)
+2. [Fathom AI Notetaker](https://fathom.video/) - 
 Real-time AI meeting assistant.
 
 ## Video Production
 
-1. [Guidde](guidde.com)
+1. [Guidde](guidde.com) - 
 Guidde is an AI-powered tool designed to help you instantly create step-by-step visual tutorials based on your screen activity
 
 ## AI-assisted Developer Tools
@@ -69,5 +69,5 @@ Guidde is an AI-powered tool designed to help you instantly create step-by-step 
 
 ## Office Tool
 
-1. [PDF.ai](https://pdf.ai)
+1. [PDF.ai](https://pdf.ai) - 
 Chat with your doc with AI. PDF Max size: 50mb
