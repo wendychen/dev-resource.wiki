@@ -61,14 +61,11 @@ Guidde is an AI-powered tool designed to help you instantly create step-by-step 
 
 ## AI-assisted Developer Tools
 
-**1. Github Copilot**
-GitHub Copilot is an entry-level choice—an “AI-powered keyboard assistant” that helps speed up your coding.
+**1. Github Copilot** - GitHub Copilot is an entry-level choice—an “AI-powered keyboard assistant” that helps speed up your coding.
 
-**2. Cursor**
-Cursor is an “AI toolbox integration” that’s gradually becoming the mainstream AI-powered IDE.
+**2. Cursor** - Cursor is an “AI toolbox integration” that’s gradually becoming the mainstream AI-powered IDE.
 
-**3. Windsurf**
-Windsurf acts as an “AI team proxy,” progressively taking over some mid-level developer tasks.
+**3. Windsurf** - Windsurf acts as an “AI team proxy,” progressively taking over some mid-level developer tasks.
 
 ## Office Tool
 
