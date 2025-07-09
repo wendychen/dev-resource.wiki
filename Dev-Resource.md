@@ -24,6 +24,15 @@ Hugging Face
 2. [FLATICON](https://www.flaticon.com/)
 3. [ICONS8](https://icons8.com/)
 
+## AI Website Builder (No Code Website)
+
+1. [Framer](https://www.framer.com/)
+2. [TypeDream](https://typedream.com/)
+
+## App Builder (No-code App Builder)
+
+1. [softr](https://www.softr.io/)
+
 ## Front End
 
 1. [This Week in React](https://thisweekinreact.com/)
