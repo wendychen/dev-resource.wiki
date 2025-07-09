@@ -32,6 +32,7 @@ Hugging Face
 ## App Builder (No-code App Builder)
 
 1. [softr](https://www.softr.io/)
+Softr launches databases.
 
 ## Front End
 
