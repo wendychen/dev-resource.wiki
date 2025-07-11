@@ -39,6 +39,14 @@ Softr launches databases.
 1. Chrome Extension AI assistant in solving LeetCode problem
 https://www.linkedin.com/posts/itsaryanchauhan_dsa-leetcode-aiinlearning-activity-7348652144008318976-gRPi
 
+## Software Architecture
+
+1. [Simon Brown](https://simonbrown.je)
+"I'm the author of Software Architecture for Developers;
+a developer-friendly guide to software architecture, technical leadership and the balance with agility.
+I'm also the creator of the C4 software architecture model and the founder of Structurizr,
+a collection of tooling to help software teams visualise, document and explore their software architecture."
+
 ## Front End
 
 1. [This Week in React](https://thisweekinreact.com/)
@@ -67,9 +75,9 @@ Guidde is an AI-powered tool designed to help you instantly create step-by-step 
 
 ## AI-assisted Developer Tools
 
-**1. Github Copilot** - GitHub Copilot is an entry-level choice—an “AI-powered keyboard assistant” that helps speed up your coding.
-**2. Cursor** - Cursor is an “AI toolbox integration” that’s gradually becoming the mainstream AI-powered IDE.
-**3. Windsurf** - Windsurf acts as an “AI team proxy,” progressively taking over some mid-level developer tasks.
+1. **Github Copilot** - GitHub Copilot is an entry-level choice—an “AI-powered keyboard assistant” that helps speed up your coding.
+2. **Cursor** - Cursor is an “AI toolbox integration” that’s gradually becoming the mainstream AI-powered IDE.
+3. **Windsurf** - Windsurf acts as an “AI team proxy,” progressively taking over some mid-level developer tasks.
 
 ## Office Tool
 
